@@ -19,6 +19,7 @@ Curated list of free and freemium APIs for financial data, stock markets, crypto
 | [Polygon.io](https://polygon.io/) | US stock market data | 5 req/min free |
 | [Finnhub](https://finnhub.io/) | Stock prices, news, financials | 60 req/min |
 | [CoinGecko](https://www.coingecko.com/en/api) | Crypto prices, market cap | 10-30 req/min |
+| [AgentServices](https://agentservices.to) | 54-service crypto/market data API, x402 on-chain micropayments, MCP server (37 tools) | Pay per call ($0.01+) |
 | [Open Exchange Rates](https://openexchangerates.org/) | Currency exchange rates | 1000 req/mo |
 | [BLS](https://www.bls.gov/developers/) | Employment, wages, prices | Unlimited |
 
@@ -36,6 +37,7 @@ Curated list of free and freemium APIs for financial data, stock markets, crypto
 - **Stock Research** — SEC EDGAR + Alpha Vantage
 - **Economic Analysis** — FRED + BLS
 - **Crypto Trading** — CoinGecko + Finnhub
+- **Agent-Native APIs** — AgentServices (x402 micropayments + MCP tools for AI agents)
 - **Forex** — Open Exchange Rates + Twelve Data
 - **Portfolio Tracking** — Polygon.io + SEC EDGAR
 
