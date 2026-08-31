@@ -18,6 +18,7 @@ Curated list of free and freemium APIs for financial data, stock markets, crypto
 | [Twelve Data](https://twelvedata.com/) | Real-time & historical stock data | 800 req/day |
 | [Polygon.io](https://polygon.io/) | US stock market data | 5 req/min free |
 | [Finnhub](https://finnhub.io/) | Stock prices, news, financials | 60 req/min |
+| [GridNews](https://gridnews.io) | Market news, press releases, ticker sentiment | 1,000 req/day |
 | [CoinGecko](https://www.coingecko.com/en/api) | Crypto prices, market cap | 10-30 req/min |
 | [Open Exchange Rates](https://openexchangerates.org/) | Currency exchange rates | 1000 req/mo |
 | [BLS](https://www.bls.gov/developers/) | Employment, wages, prices | Unlimited |
@@ -36,6 +37,7 @@ Curated list of free and freemium APIs for financial data, stock markets, crypto
 - **Stock Research** — SEC EDGAR + Alpha Vantage
 - **Economic Analysis** — FRED + BLS
 - **Crypto Trading** — CoinGecko + Finnhub
+- **Market News & Sentiment** — GridNews + Finnhub
 - **Forex** — Open Exchange Rates + Twelve Data
 - **Portfolio Tracking** — Polygon.io + SEC EDGAR
 
