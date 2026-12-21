@@ -8,6 +8,7 @@ Curated list of free and freemium APIs for financial data, stock markets, crypto
 |-----|------|------|---------|
 | [SEC EDGAR](https://www.sec.gov/edgar/sec-api-documentation) | US company filings & financials | User-Agent | [Python](https://github.com/spinov001-art/sec-edgar-api-python) |
 | [Treasury FiscalData](https://fiscaldata.treasury.gov/api-documentation/) | National debt, exchange rates | None | [Python](https://github.com/spinov001-art/treasury-api-python) |
+| [AI K-Stock Data](https://aikstockdata.com/) | Korean equities confirmed closes, DART disclosures & earnings (remote MCP) | None | [GitHub](https://github.com/na77tech-creator/aikstockdata) |
 
 ## Free APIs (API Key Required)
 
